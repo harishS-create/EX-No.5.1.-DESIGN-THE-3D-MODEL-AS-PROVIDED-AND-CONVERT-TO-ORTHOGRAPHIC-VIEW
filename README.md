@@ -92,6 +92,7 @@ Use the Dimension (D) tool to add key overall length, width, height, and diamete
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 
 ## OUTPUT
+<img width="1222" height="856" alt="5 1" src="https://github.com/user-attachments/assets/36912f79-52a2-4022-aa9c-cb906a1a6478" />
 
 
 ## RESULT:
